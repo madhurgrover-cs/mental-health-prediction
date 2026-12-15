@@ -108,7 +108,7 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-The notebook (`notebooks/mental_health_prediction.ipynb`) was built on Kaggle. To run it elsewhere, change the file path in cell 1 to `dataset/student_depression_dataset.csv`.
+The notebook (`notebooks/mental_health_prediction.ipynb`) was built on Kaggle and runs there or locally from the `notebooks/` folder. Cell 1 finds the CSV automatically.
 
 The app retrains the same Logistic Regression pipeline from the CSV when it starts (cached, about 1 second). This avoids scikit-learn version mismatches between Kaggle and Streamlit Cloud.
 
