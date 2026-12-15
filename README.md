@@ -4,7 +4,7 @@ A machine learning project that predicts whether a student is at risk of depress
 
 > **Disclaimer:** This project finds patterns in a survey dataset. It is **not** a medical or diagnostic tool. If you are struggling, please talk to someone you trust or a mental health professional (India: Tele-MANAS, 14416).
 
-**Live app:** _add your Streamlit link here_
+**Live app:** https://madhur-mental-health-prediction.streamlit.app/
 
 ---
 
